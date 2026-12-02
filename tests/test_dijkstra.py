@@ -1,20 +1,33 @@
 
 import unittest
-from campus_graph import CampusGraph
+from campus_graph import CAMPUS_GRAPH, dijkstra
 
 class TestDijkstra(unittest.TestCase):
 
     def test_shortest_path(self):
-        graph = CampusGraph()
-        graph.add_edge("A", "B", 4)
-        graph.add_edge("B", "C", 3)
-        graph.add_edge("A", "C", 10)
+        distance, path = dijkstra(
+            CAMPUS_GRAPH,
+            "Main Gate",
+            "Library"
+        )
 
-        distance, path = graph.dijkstra("A", "C")
+        self.assertEqual(distance, 270)
+        self.assertEqual(
+            path,
+            ["Main Gate", "Academic Block", "Library"]
+        )
 
-        self.assertEqual(distance, 7)
-        self.assertEqual(path, ["A", "B", "C"])
+    def test_same_location(self):
+        distance, path = dijkstra(
+            CAMPUS_GRAPH,
+            "Library",
+            "Library"
+        )
+
+        self.assertEqual(distance, 0)
+        self.assertEqual(path, ["Library"])
 
 if __name__ == "__main__":
     unittest.main()
-  
+
+
