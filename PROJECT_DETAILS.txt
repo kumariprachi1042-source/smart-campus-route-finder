@@ -1,0 +1,8 @@
+PROJECT TITLE: Smart Campus Route Finder
+GROUP SIZE: 1 (Individual project)
+DSA CONCEPT: Weighted Graph, Adjacency List, Dijkstra's Shortest Path Algorithm
+TECH STACK: Python 3, Flask, HTML, CSS, heapq
+DATABASE: Not required in this prototype; graph data is stored in a Python file.
+PROBLEM: Finding a short walking route between campus locations.
+SOLUTION: Model locations as graph vertices and walkways as weighted edges; run Dijkstra's algorithm to find the minimum-distance path.
+IMPORTANT: Sample locations and distances are fictional. Replace with actual campus data before claiming real campus coverage.

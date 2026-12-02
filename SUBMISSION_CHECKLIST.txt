@@ -1,0 +1,9 @@
+BEFORE SUBMISSION
+[ ] Add your name, roll number, college, guide and academic session to the synopsis.
+[ ] Add your name and roll number to the PPT title slide.
+[ ] Replace fictional campus locations/distances with your college's actual verified locations if required.
+[ ] Run the app locally and test at least 3 source/destination pairs.
+[ ] Run tests: python -m unittest discover -s tests -v
+[ ] Create your own GitHub repository and push the project.
+[ ] Paste the real GitHub repository URL in the form only after upload succeeds.
+[ ] Be ready to explain: vertex, edge, weight, adjacency list, priority queue, Dijkstra, and complexity.
